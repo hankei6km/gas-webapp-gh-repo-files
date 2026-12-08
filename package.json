@@ -39,7 +39,7 @@
   "dependencies": {
     "@types/hast": "^3.0.5",
     "hast-util-sanitize": "^5.0.2",
-    "hastscript": "^9.0.1",
+    "hastscript": "^9.0.3",
     "mdast-util-from-markdown": "^2.1.0",
     "mdast-util-gfm": "^3.1.0",
     "mdast-util-to-hast": "^13.2.2",
